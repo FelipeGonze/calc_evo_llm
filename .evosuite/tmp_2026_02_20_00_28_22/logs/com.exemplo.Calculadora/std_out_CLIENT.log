@@ -1,0 +1,32 @@
+* Starting client
+* Connecting to master process on port 21606
+* Analyzing classpath: 
+  - C:\Projetos\calc\target\test-classes
+  - C:\Projetos\calc\target\classes
+  - C:\Users\Gonze\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar
+  - C:\Users\Gonze\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar
+* Finished analyzing classpath
+* Generating tests for class com.exemplo.Calculadora
+* Test criterion:
+  - Branch Coverage
+* Setting up search algorithm for whole suite generation
+* Loaded 10 tests from C:\Projetos\calc\.evosuite\evosuite-seeds\com.exemplo.Calculadora.seed
+* Total number of test goals: 4
+* Using seed 1771558103983
+* Starting evolution
+* Search finished after 1s and 0 generations, 5157 statements, best individual has fitness: 0.0
+* Writing sequences to pool
+* Minimizing test suite
+* Going to analyze the coverage criteria
+* Coverage analysis for criterion BRANCH
+* Coverage of criterion BRANCH: 100%
+* Total number of goals: 4
+* Number of covered goals: 4
+* Generated 3 tests with total length 6
+* Resulting test suite's coverage: 100%
+* Generating assertions
+* Resulting test suite's mutation score: 94%
+* Compiling and checking tests
+* Writing JUnit test case 'Calculadora_ESTest' to C:\Projetos\calc\.evosuite\tmp_2026_02_20_00_28_22\tests
+* Done!
+
